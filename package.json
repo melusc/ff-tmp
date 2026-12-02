@@ -18,7 +18,7 @@
 	"private": true,
 	"packageManager": "pnpm@12.13.0",
 	"devDependencies": {
-		"@lusc/eslint-config": "^21.0.0",
+		"@lusc/eslint-config": "^22.0.0",
 		"@lusc/tsconfig": "^8.0.0",
 		"@types/node": "^26.6.6",
 		"eslint": "^10.12.0",
